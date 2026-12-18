@@ -1,9 +1,9 @@
 // Nombre y Apellido: Lautaro Huarte
 // Curso: 6° Año
 // Grupo: No existe
-// Taller de laboratorio de desarrollo de webs estaticas
+// Taller de laboratorio de desarrollo de web estaticas
 
-// Trabajo Practico N°2
+// Trabajo Practico N°3
 // No cambies los nombres de las funciones.
 
 function obtenerMayor(x, y) {

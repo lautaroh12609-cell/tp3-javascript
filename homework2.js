@@ -1,8 +1,7 @@
 // Nombre y Apellido: Lautaro Huarte
 // Curso: 6° Año
-// Grupo: No especificado
-// Taller de Programacion III
-// Departamento de Informatica - EEST n°1 - Raul Scalabrini Ortiz
+// Grupo: No existe
+// Taller de laboratorio de desarrollo de webs estaticas
 
 // Trabajo Practico N°2
 // No cambies los nombres de las funciones.
